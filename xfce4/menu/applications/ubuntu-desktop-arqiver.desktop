@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Archive Managers (see ubuntu-desktop.menu)
+# /app/scripts/arqiver.sh installs Arqiver on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Arqiver
+Comment=Installs Arqiver on first use if needed, then starts it
+Exec=/app/scripts/arqiver.sh
+Icon=package-x-generic
+Terminal=false
+Categories=X-UbuntuDesktop-ArchiveManagers;
