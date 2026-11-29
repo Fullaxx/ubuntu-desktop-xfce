@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Editors (see ubuntu-desktop.menu)
+# /app/scripts/cherrytree.sh installs CherryTree on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=CherryTree
+Comment=Installs CherryTree on first use if needed, then starts it
+Exec=/app/scripts/cherrytree.sh
+Icon=accessories-text-editor
+Terminal=false
+Categories=X-UbuntuDesktop-Editors;
