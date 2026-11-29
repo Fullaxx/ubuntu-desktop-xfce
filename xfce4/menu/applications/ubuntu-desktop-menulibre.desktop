@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Customization (see ubuntu-desktop.menu)
+# /app/scripts/menulibre.sh installs MenuLibre on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=MenuLibre
+Comment=Installs MenuLibre on first use if needed, then starts it
+Exec=/app/scripts/menulibre.sh
+Icon=preferences-desktop
+Terminal=false
+Categories=X-UbuntuDesktop-Customization;
