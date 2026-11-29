@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Archive Managers (see ubuntu-desktop.menu)
+# /app/scripts/xarchiver.sh installs Xarchiver on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Xarchiver
+Comment=Installs Xarchiver on first use if needed, then starts it
+Exec=/app/scripts/xarchiver.sh
+Icon=package-x-generic
+Terminal=false
+Categories=X-UbuntuDesktop-ArchiveManagers;
