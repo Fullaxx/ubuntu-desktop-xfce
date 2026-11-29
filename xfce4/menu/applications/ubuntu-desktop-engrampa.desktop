@@ -1,4 +1,4 @@
-# Applications > Ubuntu Desktop > Utilities > Archive Managers (see ubuntu-desktop.menu)
+# Applications > Ubuntu Desktop > Archive Managers (see ubuntu-desktop.menu)
 # /app/scripts/engrampa.sh installs Engrampa on first use (xterm windows), then starts it
 [Desktop Entry]
 Type=Application
