@@ -44,6 +44,7 @@ RUN apt-get update && \
       tigervnc-tools \
       tumbler \
       tzdata \
+      unzip \
       wget \
       x11-utils \
       x11-xserver-utils \
