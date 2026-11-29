@@ -316,6 +316,9 @@ Calculators:
 Passwords:
 * [keepassxc](https://keepassxc.org/)
 
+Customization:
+* [menulibre](https://github.com/bluesabre/menulibre)
+
 Many more convenience scripts are available (see the list in [ubuntu-desktop](https://github.com/Fullaxx/ubuntu-desktop#using-the-openbox-desktop-environment)), though some may not install on Ubuntu 24.04. \
 Run any of them from a terminal inside the desktop
 ```

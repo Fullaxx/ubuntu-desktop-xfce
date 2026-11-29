@@ -34,6 +34,7 @@
       <Menuname>graphics</Menuname>
       <Menuname>av</Menuname>
       <Menuname>utilities</Menuname>
+      <Menuname>customization</Menuname>
       <Menuname>reveng</Menuname>
       <Menuname>misc</Menuname>
       <Merge type="all"/>
@@ -167,6 +168,13 @@
         <Directory>ubuntu-desktop-passwords.directory</Directory>
         <Include><Category>X-UbuntuDesktop-Passwords</Category></Include>
       </Menu>
+    </Menu>
+
+    <!-- Customization is the Xfce menu's own: MenuLibre edits the XDG menus Xfce shows; Openbox shows its menu.xml -->
+    <Menu>
+      <Name>customization</Name>
+      <Directory>ubuntu-desktop-customization.directory</Directory>
+      <Include><Category>X-UbuntuDesktop-Customization</Category></Include>
     </Menu>
 
     <Menu>
