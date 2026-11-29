@@ -28,6 +28,7 @@
       <Menuname>editors</Menuname>
       <Menuname>network</Menuname>
       <Menuname>filemanagers</Menuname>
+      <Menuname>archivemanagers</Menuname>
       <Menuname>games</Menuname>
       <Menuname>music</Menuname>
       <Menuname>graphics</Menuname>
@@ -114,6 +115,13 @@
       <Include><Category>X-UbuntuDesktop-FileManagers</Category></Include>
     </Menu>
 
+    <!-- The archive managers, after File Managers as in the Openbox menu -->
+    <Menu>
+      <Name>archivemanagers</Name>
+      <Directory>ubuntu-desktop-archivemanagers.directory</Directory>
+      <Include><Category>X-UbuntuDesktop-ArchiveManagers</Category></Include>
+    </Menu>
+
     <Menu>
       <Name>games</Name>
       <Directory>ubuntu-desktop-games.directory</Directory>
@@ -145,7 +153,6 @@
       <Layout>
         <Menuname>calculators</Menuname>
         <Menuname>passwords</Menuname>
-        <Menuname>archivemanagers</Menuname>
         <Merge type="all"/>
       </Layout>
 
@@ -159,12 +166,6 @@
         <Name>passwords</Name>
         <Directory>ubuntu-desktop-passwords.directory</Directory>
         <Include><Category>X-UbuntuDesktop-Passwords</Category></Include>
-      </Menu>
-
-      <Menu>
-        <Name>archivemanagers</Name>
-        <Directory>ubuntu-desktop-archivemanagers.directory</Directory>
-        <Include><Category>X-UbuntuDesktop-ArchiveManagers</Category></Include>
       </Menu>
     </Menu>
 

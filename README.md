@@ -294,6 +294,9 @@ Network Tools:
 File Managers:
 * [4pane](http://www.4pane.co.uk/), [caja](https://github.com/mate-desktop/caja), [doublecommander](https://doublecmd.sourceforge.io/), [krusader](https://krusader.org/), [nemo](https://github.com/linuxmint/nemo), [pcmanfm](https://wiki.lxde.org/en/PCManFM), [spacefm](https://ignorantguru.github.io/spacefm/), [xfe](http://roland65.free.fr/xfe/), [worker](http://www.boomerangsworld.de/cms/worker/)
 
+Archive Managers:
+* [engrampa](https://github.com/mate-desktop/engrampa)
+
 Games:
 * [Steam](https://store.steampowered.com/)
 
@@ -311,9 +314,6 @@ Calculators:
 
 Passwords:
 * [keepassxc](https://keepassxc.org/)
-
-Archive Managers:
-* [engrampa](https://github.com/mate-desktop/engrampa)
 
 Many more convenience scripts are available (see the list in [ubuntu-desktop](https://github.com/Fullaxx/ubuntu-desktop#using-the-openbox-desktop-environment)), though some don't support Ubuntu 26.04 yet. \
 Run any of them from a terminal inside the desktop
