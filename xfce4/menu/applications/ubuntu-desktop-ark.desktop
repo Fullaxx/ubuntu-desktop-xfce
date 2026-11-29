@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Archive Managers (see ubuntu-desktop.menu)
+# /app/scripts/ark.sh installs Ark on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Ark
+Comment=Installs Ark on first use if needed, then starts it
+Exec=/app/scripts/ark.sh
+Icon=package-x-generic
+Terminal=false
+Categories=X-UbuntuDesktop-ArchiveManagers;
