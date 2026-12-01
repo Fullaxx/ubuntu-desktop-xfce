@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Editors (see ubuntu-desktop.menu)
+# /app/scripts/notepadqq.sh installs Notepadqq on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Notepadqq
+Comment=Installs Notepadqq on first use if needed, then starts it
+Exec=/app/scripts/notepadqq.sh
+Icon=accessories-text-editor
+Terminal=false
+Categories=X-UbuntuDesktop-Editors;
