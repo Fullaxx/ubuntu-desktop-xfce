@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Editors (see ubuntu-desktop.menu)
+# /app/scripts/netbeans.sh installs Apache NetBeans on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Apache NetBeans
+Comment=Installs Apache NetBeans on first use if needed, then starts it
+Exec=/app/scripts/netbeans.sh
+Icon=accessories-text-editor
+Terminal=false
+Categories=X-UbuntuDesktop-Editors;
