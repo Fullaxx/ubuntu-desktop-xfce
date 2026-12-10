@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Network > Browsers (see ubuntu-desktop.menu)
+# /app/scripts/nordstjernen.sh installs Nordstjernen on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Nordstjernen
+Comment=Installs Nordstjernen on first use if needed, then starts it
+Exec=/app/scripts/nordstjernen.sh
+Icon=web-browser
+Terminal=false
+Categories=X-UbuntuDesktop-Browsers;
