@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Network > Browsers (see ubuntu-desktop.menu)
+# /app/scripts/zenbrowser.sh installs Zen Browser on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Zen Browser
+Comment=Installs Zen Browser on first use if needed, then starts it
+Exec=/app/scripts/zenbrowser.sh
+Icon=web-browser
+Terminal=false
+Categories=X-UbuntuDesktop-Browsers;
