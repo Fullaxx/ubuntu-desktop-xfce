@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Network > Chat (see ubuntu-desktop.menu)
+# /app/scripts/commet.sh installs Commet on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Commet
+Comment=Installs Commet on first use if needed, then starts it
+Exec=/app/scripts/commet.sh
+Icon=im-message-new
+Terminal=false
+Categories=X-UbuntuDesktop-Chat;

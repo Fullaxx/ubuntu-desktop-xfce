@@ -280,7 +280,7 @@ BitTorrent:
 * [BiglyBT](https://www.biglybt.com/), [deluge](https://deluge-torrent.org/), [qbittorrent](https://www.qbittorrent.org/), [ktorrent](https://apps.kde.org/ktorrent/), transmission-gtk
 
 Chat:
-* [cinny](https://cinny.in/), [discord](https://discord.com/), [fluffychat](https://fluffychat.im/), [hexchat](https://hexchat.github.io/), [loqui](https://launchpad.net/loqui), [konversation](https://konversation.kde.org/), [kvirc](https://www.kvirc.net/), [pidgin](https://pidgin.im/), [polari](https://wiki.gnome.org/Apps/Polari), [quassel](https://quassel-irc.org/), [signal](https://signal.org/), [slack](https://slack.com/), [srain](https://srain.silverrainz.me/)
+* [cinny](https://cinny.in/), [commet](https://commet.chat/), [discord](https://discord.com/), [fluffychat](https://fluffychat.im/), [hexchat](https://hexchat.github.io/), [loqui](https://launchpad.net/loqui), [konversation](https://konversation.kde.org/), [kvirc](https://www.kvirc.net/), [pidgin](https://pidgin.im/), [polari](https://wiki.gnome.org/Apps/Polari), [quassel](https://quassel-irc.org/), [signal](https://signal.org/), [slack](https://slack.com/), [srain](https://srain.silverrainz.me/)
 
 Mail:
 * [claws-mail](https://www.claws-mail.org/), [sylpheed](https://sylpheed.sraoss.jp/en/), [thunderbird](https://www.thunderbird.net/)
