@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Network > Chat (see ubuntu-desktop.menu)
+# /app/scripts/cinny.sh installs Cinny on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=Cinny
+Comment=Installs Cinny on first use if needed, then starts it
+Exec=/app/scripts/cinny.sh
+Icon=im-message-new
+Terminal=false
+Categories=X-UbuntuDesktop-Chat;
