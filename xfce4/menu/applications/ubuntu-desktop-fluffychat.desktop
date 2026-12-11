@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > Network > Chat (see ubuntu-desktop.menu)
+# /app/scripts/fluffychat.sh installs FluffyChat on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=FluffyChat
+Comment=Installs FluffyChat on first use if needed, then starts it
+Exec=/app/scripts/fluffychat.sh
+Icon=im-message-new
+Terminal=false
+Categories=X-UbuntuDesktop-Chat;
