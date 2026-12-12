@@ -1,0 +1,10 @@
+# Applications > Ubuntu Desktop > AV (see ubuntu-desktop.menu)
+# /app/scripts/videocut.sh installs VideoCut on first use (xterm windows), then starts it
+[Desktop Entry]
+Type=Application
+Name=VideoCut
+Comment=Installs VideoCut on first use if needed, then starts it
+Exec=/app/scripts/videocut.sh
+Icon=video-x-generic
+Terminal=false
+Categories=X-UbuntuDesktop-AV;
