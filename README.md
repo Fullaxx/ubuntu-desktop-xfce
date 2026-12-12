@@ -308,7 +308,7 @@ Graphics:
 * [gimp](https://www.gimp.org/), [inkscape](https://inkscape.org/), [krita](https://krita.org/), [blender](https://www.blender.org/)
 
 AV:
-* [guvcview](https://guvcview.sourceforge.net/), [kdenlive](https://kdenlive.org/), [winff](https://github.com/WinFF/winff), [flowblade](https://jliljebl.github.io/flowblade/), [shotcut](https://www.shotcut.org/), [gopchop](https://gopchop.org/), [openshot](https://www.openshot.org/)
+* [guvcview](https://guvcview.sourceforge.net/), [kdenlive](https://kdenlive.org/), [winff](https://github.com/WinFF/winff), [flowblade](https://jliljebl.github.io/flowblade/), [shotcut](https://www.shotcut.org/), [gopchop](https://gopchop.org/), [openshot](https://www.openshot.org/), [videocut](https://github.com/kanehekili/VideoCut)
 
 Calculators:
 * [galculator](http://galculator.mnim.org/), [gnome-calculator](https://apps.gnome.org/Calculator/), [kcalc](https://apps.kde.org/kcalc/), [mate-calc](https://github.com/mate-desktop/mate-calc), [qalculate](https://qalculate.github.io/), [speedcrunch](https://speedcrunch.org/)
