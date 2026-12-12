@@ -197,7 +197,8 @@ set_wallpaper_xfce4.sh 5 cover
 Sound, FUSE (sshfs), FlatPak and VeraCrypt need extra docker run options, each with its own cost: [PRIVILEGES.md](PRIVILEGES.md)
 
 ## Troubleshooting
-Known problems and their fixes, such as browser tabs crashing: [troubleshooting/](troubleshooting/)
+Known problems and their fixes: [troubleshooting/](troubleshooting/) \
+Web browsers or apps like Discord crashing often? The container could be short of shared memory: [SHARED_MEMORY.md](troubleshooting/SHARED_MEMORY.md)
 
 ## Run the image
 Run the image on localhost port 5901 with default configuration
